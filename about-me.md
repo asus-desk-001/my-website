@@ -7,6 +7,7 @@
     - [学习感悟](#学习感悟)
   - [学习计划](#学习计划)
   - [推荐资源](#推荐资源)
+  - [本周新学的技能](#本周新学的技能)
 
 
 ![我的头像](./images/avatar.png)
@@ -75,3 +76,6 @@ HTML/CSS掌握情况中规中矩，Git的熟悉情况也还行
 - [VS Code 官方文档](https://code.visualstudio.com/docs)
 - [Git 官方网站](https://git-scm.com/) 我学过的第一段代码：print("Hello, World!")
   > "任何足够先进的技术，都与魔法无异。" — Arthur C. Clarke
+## 本周新学的技能
+- Git 版本控制基础
+- git init / add / commit / log / diff
