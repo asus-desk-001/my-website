@@ -1,0 +1,2 @@
+echo "# 学习笔记" > notes.md
+echo "- 第7周：学习了 Git 基础操作" >> notes.md
